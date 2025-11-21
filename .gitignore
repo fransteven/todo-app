@@ -1,0 +1,61 @@
+# --- Python General ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.manifest
+*.spec
+
+# --- Entornos Virtuales ---
+# He incluido el nombre específico de tu entorno actual:
+fastapienv/
+venv/
+.venv/
+env/
+.env/
+
+# --- Variables de Entorno y Secretos (CRÍTICO) ---
+# Tienes instalado 'python-dotenv', así que bloqueamos los archivos de secretos
+.env
+.env.prod
+.env.dev
+.env.test
+.env.local
+# Mantén .env.example si quieres subir una plantilla sin claves reales
+
+# --- Base de Datos (SQLAlchemy) ---
+# Si usas SQLite localmente, esto evita subir la DB
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Certificados y Llaves (Cryptography / Jose) ---
+# Como usas librerías de encriptación, bloqueamos llaves privadas por seguridad
+*.pem
+*.key
+*.pub
+*.crt
+
+# --- Logs (Uvicorn / General) ---
+*.log
+logs/
+
+# --- IDEs y Editores ---
+.vscode/
+.idea/
+
+# --- Sistema Operativo (Windows y macOS) ---
+# Vital para tu transición a Mac
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Coverage y Tests (Si usas pytest más adelante) ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Cargas de Archivos (python-multipart) ---
+# Si tu API permite subir archivos y los guardas en una carpeta local,
+# descomenta la siguiente línea y pon el nombre de tu carpeta:
+# uploads/
